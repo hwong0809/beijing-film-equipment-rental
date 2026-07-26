@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beijing-film-equipment-rental.vercel.app/sitemap.xml

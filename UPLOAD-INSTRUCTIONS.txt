@@ -1,0 +1,21 @@
+BEIJING FILM EQUIPMENT RENTAL — ROOT-ONLY WEBSITE
+
+Repository/project name:
+beijing-film-equipment-rental
+
+GitHub description:
+Beijing film equipment rental for cinema cameras, lenses, lighting, grip, sound, monitoring and local production crews.
+
+Unzip this package, select every file inside it, and upload all files together to the GitHub repository root.
+
+Vercel settings:
+Framework Preset: Other
+Root Directory: ./
+Build Command: empty
+Output Directory: empty
+
+Expected domain:
+https://beijing-film-equipment-rental.vercel.app
+
+All CTA buttons link to:
+https://www.shootinchina.com/
